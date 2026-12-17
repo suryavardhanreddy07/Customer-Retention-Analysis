@@ -1,0 +1,20 @@
+
+# Python cache and environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large datasets and exports
+dataset/*.xlsx
+customer_retention_cleaned.csv
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
